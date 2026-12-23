@@ -10,20 +10,25 @@ Written from real experiences, unfinished thoughts, and handwritten notebooks. R
 
 ## 📖 Read the Book
 
-🌐 **Official Website:** https://beforeme-moon.netlify.app/
+🌐 **Official website:** https://beforememoon.com/
 
-🛒 **Get the E-book:** https://payhip.com/b/4xL3e
+| Edition | Details | Price | Buy |
+| --- | --- | --- | --- |
+| Paperback | A5, 148 × 210 mm, 113 pages, ISBN 9789403998503 | €18.99 | [Bookmundo](https://publishnl.bookmundo.com/books/22134439) |
+| Hardcover | 155 × 235 mm, 113 pages, ISBN 9789403998459 | €33.01 | [Bookmundo](https://publishnl.bookmundo.com/site/?r=userwebsite/bookdetails&id=22134424) |
+| E-book | PDF + EPUB, first digital edition | €9.99 | [Payhip](https://payhip.com/b/4xL3e) |
 
-- **Edition:** First Digital Edition
-- **Format:** PDF & EPUB
-- **Language:** English
-- **Author:** Mike Ramírez
+Published December 23, 2026. Language: English. Author: Mike Ramírez.
 
 ## 💻 About This Project
 
 The official website for *BEFORE ME, MOON*, built with HTML, CSS, and JavaScript.
 
 Designed as an interactive literary experience with editorial typography, handwritten details, and minimalist aesthetics.
+
+- `index.html`: the whole page, with its styles and scripts. No build step; Netlify publishes `main`.
+- `images/`, `press/`: web images and the downloadable press kit.
+- Retailers: once a listing is live and checked, add it to the `RETAILERS` list in `index.html`. The section stays hidden while the list is empty.
 
 ## ✒️ Author
 

@@ -4,32 +4,33 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <!-- ─────────────────────────────────────────────────────────
-       SEO / SHARING
-       Replace https://YOUR-DOMAIN.com with the final domain (3×),
-       and add a 1200×630 share image at /og-image.jpg.
-       ───────────────────────────────────────────────────────── -->
-  <title>BEFORE ME, MOON — Mike Ramírez</title>
-  <meta name="description" content="BEFORE ME, MOON is a poetry collection by Mike Ramírez exploring memory, childhood, addiction, identity, freedom, hospitals, love and the places we return to.">
+  <title>BEFORE ME, MOON by Mike Ramírez | Official Author Website</title>
+  <meta name="description" content="Official website of Mike Ramírez, author of BEFORE ME, MOON: 75 poems, fragments and short prose on addiction, grief, memory and recovery.">
   <meta name="author" content="Mike Ramírez">
-  <link rel="canonical" href="https://YOUR-DOMAIN.com/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://beforememoon.com/">
 
   <meta property="og:type" content="book">
   <meta property="og:site_name" content="BEFORE ME, MOON">
-  <meta property="og:title" content="BEFORE ME, MOON — Mike Ramírez">
-  <meta property="og:description" content="Before I could name the world, I named the moon. 75 poems. Out now as an ebook.">
-  <meta property="og:url" content="https://YOUR-DOMAIN.com/">
-  <meta property="og:image" content="https://YOUR-DOMAIN.com/og-image.jpg"><!-- placeholder: social preview image -->
-  <meta property="og:image:alt" content="BEFORE ME, MOON — poetry by Mike Ramírez">
-  <meta property="book:author" content="Mike Ramírez">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="BEFORE ME, MOON by Mike Ramírez">
+  <meta property="og:description" content="Before I could name the world, I named the moon. 75 poems, fragments and short prose. Out now in paperback, hardcover and e-book.">
+  <meta property="og:url" content="https://beforememoon.com/">
+  <meta property="og:image" content="https://beforememoon.com/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The cover of BEFORE ME, MOON by Mike Ramírez beside the title">
+  <meta property="book:author" content="https://beforememoon.com/#author">
+  <meta property="book:isbn" content="9789403998503">
+  <meta property="book:release_date" content="2026-12-23">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="BEFORE ME, MOON — Mike Ramírez">
-  <meta name="twitter:description" content="Before I could name the world, I named the moon.">
-  <meta name="twitter:image" content="https://YOUR-DOMAIN.com/og-image.jpg">
+  <meta name="twitter:title" content="BEFORE ME, MOON by Mike Ramírez">
+  <meta name="twitter:description" content="75 poems, fragments and short prose. Out now in paperback, hardcover and e-book.">
+  <meta name="twitter:image" content="https://beforememoon.com/images/og-image.jpg">
 
   <meta name="theme-color" content="#EAE6DE">
   <meta name="color-scheme" content="light">
-  <!-- Favicon placeholder: a crescent drawn inline. Swap for /favicon.png later if you like. -->
+  <!-- Favicon: a crescent drawn inline -->
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23EAE6DE'/%3E%3Cpath d='M40 10a22 22 0 1 0 14 36A18 18 0 1 1 40 10z' fill='none' stroke='%23111' stroke-width='3.5' stroke-linejoin='round'/%3E%3C/svg%3E">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -334,11 +335,13 @@ em { font-style: italic; }
   letter-spacing: .06em;
 }
 .nav__phase { display: inline-flex; width: 14px; height: 14px; }
-.nav__links ul { display: flex; gap: var(--s-6); }
+.nav__links ul { display: flex; gap: clamp(var(--s-4), 2vw, var(--s-6)); }
+.nav__logo { white-space: nowrap; }
+@media (min-width: 1080px) { .nav__links a { white-space: nowrap; } }
 .nav__links a {
   font-family: var(--f-mono);
-  font-size: var(--t-meta);
-  letter-spacing: .12em;
+  font-size: .75rem;
+  letter-spacing: .08em;
   text-transform: uppercase;
 }
 .nav__links a.pen-link--red { color: var(--red); }
@@ -353,7 +356,7 @@ em { font-style: italic; }
 }
 
 /* mobile menu: a full paper page */
-@media (max-width: 767px) {
+@media (max-width: 1079px) {
   .js .nav__toggle { display: inline-flex; align-items: center; justify-content: flex-end; }
   .js .nav__links {
     position: fixed;
@@ -369,8 +372,8 @@ em { font-style: italic; }
   }
   .js .nav.is-open .nav__links { visibility: visible; opacity: 1; transition: opacity .4s; }
   .js .nav__links ul { flex-direction: column; gap: var(--s-2); }
-  .js .nav__links a { font-family: var(--f-display); font-size: 2.75rem; letter-spacing: 0; text-transform: none; }
-  .js .nav.is-open { background: var(--paper); box-shadow: 0 1px 0 var(--rule); }
+  .js .nav__links a { font-family: var(--f-display); font-size: clamp(1.875rem, 8.4vw, 2.75rem); line-height: 1.1; letter-spacing: 0; text-transform: none; }
+  .js .nav.is-open { -webkit-backdrop-filter: none; backdrop-filter: none; background: var(--paper); box-shadow: 0 1px 0 var(--rule); }
   .no-js .nav__links ul { gap: var(--s-4); }
   .no-js .nav__logo { font-size: .875rem; }
 }
@@ -782,88 +785,10 @@ em { font-style: italic; }
   .nb-card--d { margin-top: 120px; }
 }
 
-/* ── 8  The book ─────────────────────────────────────────────── */
-.book__grid { display: grid; gap: var(--s-9); align-items: center; }
-.book__stage { perspective: 1600px; padding-block: var(--s-5); }
-.mock {
-  position: relative;
-  width: min(72vw, 360px);
-  margin-inline: auto;
-  aspect-ratio: 5 / 8;
-  transform-style: preserve-3d;
-  transform: rotateY(-16deg) rotateX(3deg);
-  transition: transform 1.4s var(--ease);
-}
-.mock:hover { transform: rotateY(-8deg) rotateX(1.5deg); }
-.mock__front {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-  background: #E9E4D9;
-  box-shadow:
-    inset 0 0 60px rgb(120 95 60 / .14),
-    0 0 0 1px rgb(0 0 0 / .05),
-    26px 34px 50px -18px rgb(40 30 15 / .45);
-}
-.mock__front img { width: 100%; height: 100%; object-fit: cover; }
-.mock__spine { /* crease along the spine */
-  position: absolute;
-  inset: 0 auto 0 0;
-  width: 5%;
-  background: linear-gradient(90deg, rgb(0 0 0 / .18), rgb(255 255 255 / .2) 60%, transparent);
-  pointer-events: none;
-}
-.mock__pages {
-  position: absolute;
-  top: 1%;
-  bottom: 1%;
-  right: -2.4%;
-  width: 2.6%;
-  background: repeating-linear-gradient(90deg, #F1EDE5 0 1px, #D8D2C6 1px 2px);
-  box-shadow: inset -3px 0 4px rgb(0 0 0 / .12);
-}
-.mock__shadow { width: 70%; height: 22px; margin: var(--s-5) auto 0; border-radius: 50%; background: rgb(40 30 15 / .28); filter: blur(16px); }
-
-.cover-art {
-  position: absolute;
-  inset: 0;
-  display: flex;
-  flex-direction: column;
-  padding: 11% 10% 9%;
-  container-type: inline-size;
-  background-image: radial-gradient(120% 80% at 30% 20%, rgb(255 255 255 / .45), transparent 60%), radial-gradient(60% 40% at 80% 90%, rgb(120 95 60 / .08), transparent 70%);
-}
-.cover-art__before { font-family: var(--f-display); font-size: 7.5cqw; letter-spacing: .08em; }
-.cover-art__moon { width: 20cqw; margin: 16cqw 0 0 auto; }
-.cover-art__moon-word { margin-top: auto; font-family: var(--f-display); font-size: 30cqw; line-height: .8; letter-spacing: -.04em; margin-left: -.04em; }
-.cover-art__author { margin-top: 7cqw; font-family: var(--f-serif); font-size: 4.4cqw; letter-spacing: .3em; text-transform: uppercase; }
-.cover-art__scratch { position: absolute; left: 8%; right: 18%; top: 56%; width: 74%; height: 5cqw; transform: rotate(-3deg); }
-
-.book__text { display: grid; gap: var(--s-5); }
-.book__text .h2 { margin-top: var(--s-2); }
+/* ── Spec tables ─────────────────────────────────────────────── */
 .spec { margin-top: var(--s-4); max-width: 26rem; border-top: 1px solid var(--rule); }
 .spec div { display: flex; justify-content: space-between; gap: var(--s-4); padding-block: var(--s-3); border-bottom: 1px solid var(--rule); }
 .spec dt { font-family: var(--f-mono); font-size: var(--t-meta); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-mute); padding-top: 3px; }
-.spec__tbd { font-style: italic; color: var(--ink-mute); }
-
-/* ── The book: sales copy + buy (Payhip) ─────────────────────── */
-.sale__open {
-  max-width: 30rem;
-  font-family: var(--f-serif);
-  font-style: italic;
-  font-size: var(--t-lead);
-  line-height: 1.4;
-  color: var(--ink-soft);
-}
-.sale__body { display: grid; gap: var(--s-4); max-width: 30rem; margin-top: var(--s-2); color: var(--ink-soft); }
-.sale__last { font-style: italic; color: var(--ink); }
-.buy { display: grid; justify-items: start; gap: var(--s-3); margin-top: var(--s-5); }
-.buy__actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-4) var(--s-6); margin-bottom: var(--s-2); }
-.buy__wl { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
-@media (min-width: 900px) {
-  .book__grid { grid-template-columns: 1fr 1fr; }
-  .book__stage { order: 2; }
-}
 
 /* ── 9  Waitlist ─────────────────────────────────────────────── */
 .waitlist { background: var(--ink); color: var(--paper); }
@@ -1163,29 +1088,308 @@ em { font-style: italic; }
   .fb-leaf, .fb-book, .fb--single .fb-leaf.is-flipped { transition: none !important; }
   .fb-leaf .fb-face::after { display: none; }
 }
+
+/* ═══════════════════════════════════════════════════════════════
+   AUTHOR SITE — December 2026
+   Hero with the real cover · Editions · Author · Trade & press · Footer
+   ═══════════════════════════════════════════════════════════════ */
+:root { --ink-mute: #57534D; }
+.txt-link { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.txt-link:hover { text-decoration-color: var(--red); }
+.sec-head { display: grid; gap: var(--s-4); }
+
+/* ── Hero: title left, book right ────────────────────────────── */
+.hero { padding-bottom: var(--s-9); }
+.hero__cover { display: grid; gap: var(--s-6); align-content: center; padding-block: var(--s-6) var(--s-5); }
+.hero__moon-word { font-size: clamp(5rem, .5rem + 23.5vw, 9rem); }
+.hero__visual { position: relative; width: min(52vw, 240px); margin-inline: auto; }
+.hero__visual .hero__moon { position: absolute; z-index: 0; top: -9%; right: -42%; left: auto; width: 92%; }
+.hero__book { position: relative; z-index: 1; animation: rise 1.8s var(--ease) .5s both; }
+.hero__visual .hero__mark { position: absolute; z-index: 3; right: auto; left: -34%; bottom: 3%; margin: 0; padding: 0; flex-direction: column-reverse; align-items: flex-start; gap: 0; }
+.hero__visual .hero__arrow { width: 52px; margin: 0 0 0 34px; transform: scaleX(-1); }
+.hero__visual .hero__mark .hand { font-size: 1.75rem; }
+@media (min-width: 900px) {
+  .hero__cover { grid-template-columns: 7fr 5fr; column-gap: var(--s-7); align-items: center; }
+  .hero__before { font-size: clamp(2.5rem, 4.6vw, 4.25rem); }
+  .hero__moon-word { font-size: clamp(9rem, 17.6vw, 15.5rem); }
+  .hero__visual { width: min(25vw, 42svh, 340px); }
+  .hero__visual .hero__moon { top: -10%; right: -40%; width: 104%; }
+  .hero__visual .hero__arrow { width: 72px; }
+  .hero__visual .hero__mark { left: -40%; }
+  .hero__visual .hero__mark .hand { font-size: 2.25rem; }
+}
+
+/* ── The object: three ways the same cover is bound ──────────── */
+.bk { position: relative; display: block; }
+.bk img { width: 100%; height: auto; }
+.bk--soft { box-shadow: 1px 1px 0 #d9d3c7, 2px 2px 0 #f2eee6, 3px 3px 0 #cfc8ba, 18px 26px 38px -16px rgb(40 30 15 / .5); }
+.bk--soft::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(0 0 0 / .16), rgb(255 255 255 / .2) 1.6%, transparent 4%); pointer-events: none; }
+.bk--hard { border-radius: 2px 4px 4px 2px; box-shadow: 2px 1px 0 #c9c1b2, 5px 3px 0 #f4f0e8, 8px 5px 0 #ece6da, 10px 6px 0 #b9b0a0, 30px 40px 50px -18px rgb(40 30 15 / .55); }
+.bk--hard img { border-radius: inherit; }
+.bk--screen { padding: 5% 5% 13%; border-radius: 12px; background: #1b1a19; box-shadow: 0 24px 40px -18px rgb(40 30 15 / .5); }
+.bk--screen img { filter: grayscale(1) contrast(1.02); }
+.bk--screen::after { content: ""; position: absolute; left: 50%; bottom: 3.4%; width: 9%; aspect-ratio: 1; border: 1px solid rgb(234 230 222 / .45); border-radius: 50%; transform: translateX(-50%); }
+
+/* ── Choose your edition ─────────────────────────────────────── */
+.editions { background: linear-gradient(var(--paper), var(--paper-deep) 22%, var(--paper-deep) 80%, var(--paper)); }
+.ed-grid { display: grid; gap: var(--s-6); margin-top: var(--s-8); }
+.ed { position: relative; display: grid; align-content: start; gap: var(--s-5); min-width: 0; padding: clamp(var(--s-5), 3vw, var(--s-7)); border: 1px solid var(--rule); }
+.ed--main { background: var(--paper-light); border-color: var(--ink); }
+.ed__stage { display: grid; place-items: end center; min-height: 250px; padding-block: var(--s-4); }
+.ed--soft-w { width: min(56%, 200px); }
+.ed--hard-w { width: min(62%, 210px); }
+.ed--screen-w { width: min(50%, 170px); }
+.ed--main .ed--soft-w { width: min(64%, 270px); }
+.ed__flag { position: absolute; z-index: 2; top: var(--s-5); right: var(--s-5); transform: rotate(5deg); }
+.ed__name { font-family: var(--f-display); font-size: clamp(1.875rem, 1.4rem + 1.4vw, 2.75rem); line-height: 1; }
+.ed__top { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--s-2) var(--s-4); }
+.ed__price { font-size: clamp(1.5rem, 1.3rem + .7vw, 2rem); line-height: 1; }
+.ed__desc { color: var(--ink-soft); font-size: 1.125rem; line-height: 1.5; }
+.ed__body { display: flex; flex-direction: column; gap: var(--s-5); }
+.ed .spec { max-width: none; margin-top: 0; font-size: 1.0625rem; line-height: 1.45; }
+.ed .spec dd { text-align: right; }
+.ed .btn-ink { width: 100%; }
+.btn-line { background: transparent; color: var(--ink); }
+.btn-line:hover { background: var(--ink); color: var(--paper); }
+.ed-note { margin-top: var(--s-6); max-width: 44rem; }
+.retailers { margin-top: var(--s-7); }
+.retailers ul { display: flex; flex-wrap: wrap; gap: var(--s-3) var(--s-6); margin-top: var(--s-3); }
+@media (min-width: 700px) and (max-width: 1099px) { .ed-grid { grid-template-columns: 1fr 1fr; } .ed--main { grid-column: 1 / -1; grid-template-columns: 5fr 6fr; column-gap: var(--s-7); align-items: center; } }
+@media (min-width: 1100px) {
+  .ed-grid { grid-template-columns: 1.25fr 1fr 1fr; }
+  .ed { grid-template-rows: auto 1fr; }
+  .ed__stage { height: 440px; }
+  .ed .btn-ink { margin-top: auto; }
+}
+
+/* ── About the collection ────────────────────────────────────── */
+.collection { padding-bottom: var(--s-9); }
+.collection__grid { display: grid; gap: var(--s-6); }
+.collection__lead { font-size: clamp(1.5rem, 1.2rem + 1.6vw, 2.375rem); line-height: 1.35; max-width: 46rem; text-wrap: pretty; }
+@media (min-width: 900px) { .collection__grid { grid-template-columns: 5fr 7fr; column-gap: var(--s-9); align-items: start; } }
+.blurb { padding-top: var(--s-8); }
+
+/* ── The person behind the pages ─────────────────────────────── */
+.author { background: var(--paper-light); }
+.author__grid { display: grid; gap: var(--s-8); }
+.author__photo { position: relative; max-width: 440px; }
+.author__photo img { width: 100%; height: auto; filter: grayscale(1) contrast(1.04); }
+.author__photo figcaption { margin-top: var(--s-3); display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--s-1) var(--s-4); }
+.author__body { display: grid; gap: 1.1em; max-width: 36rem; line-height: 1.65; }
+.author__body .h2 { margin-bottom: var(--s-4); }
+.author__first { font-size: var(--t-lead); line-height: 1.45; }
+.author__quote { margin-block: var(--s-6); padding-left: var(--s-5); border-left: 1px solid var(--red); font-style: italic; font-size: clamp(1.625rem, 1.3rem + 1.4vw, 2.375rem); line-height: 1.3; text-wrap: balance; }
+@media (min-width: 900px) {
+  .author__grid { grid-template-columns: 5fr 7fr; column-gap: var(--s-9); align-items: start; }
+  .author__photo { position: sticky; top: 92px; }
+}
+
+/* ── Bookstores, publishers & press ──────────────────────────── */
+.trade__grid { display: grid; gap: var(--s-8); margin-top: var(--s-8); }
+.trade__h3 { font-family: var(--f-display); font-size: clamp(1.625rem, 1.3rem + 1vw, 2.25rem); line-height: 1.1; }
+.sheet { background: var(--paper-light); padding: clamp(var(--s-5), 4vw, var(--s-7)); box-shadow: 0 30px 60px -34px rgb(40 30 15 / .35); }
+.sheet .spec { max-width: none; font-size: 1.0625rem; line-height: 1.45; }
+.sheet .spec dd { text-align: right; }
+.trade__side { display: grid; gap: var(--s-7); align-content: start; }
+.trade__side .trade__h3 + p { margin-top: var(--s-4); }
+.opps { display: grid; border-top: 1px solid var(--rule); margin-top: var(--s-4); }
+.opps li { padding-block: var(--s-3); border-bottom: 1px solid var(--rule); }
+.opps strong { font-weight: 500; }
+.opps span { display: block; font-size: 1.0625rem; line-height: 1.45; color: var(--ink-mute); }
+.trade__ctas { display: flex; flex-wrap: wrap; gap: var(--s-4) var(--s-5); }
+@media (min-width: 900px) { .trade__grid { grid-template-columns: 1fr 1fr; column-gap: var(--s-8); align-items: start; } }
+
+.kit { margin-top: var(--s-9); padding-top: var(--s-7); border-top: 1px solid var(--ink); }
+.kit__head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: var(--s-5); }
+.kit__grid { display: grid; gap: var(--s-6); margin-top: var(--s-7); }
+.kit__item { display: grid; gap: var(--s-2); align-content: start; justify-items: start; min-width: 0; }
+.kit__item h4 { margin: var(--s-2) 0 0; font-weight: 500; }
+.kit__item .small { line-height: 1.5; }
+.kit__thumb { display: grid; place-items: center; width: 100%; height: 230px; background: var(--paper-deep); overflow: hidden; }
+.kit__thumb img { height: 180px; width: auto; box-shadow: 0 12px 20px -10px rgb(40 30 15 / .5); }
+.kit__thumb p { padding: var(--s-5); font-family: var(--f-display); font-size: 1.5rem; line-height: 1.2; text-align: center; }
+.kit__texts { display: grid; margin-top: var(--s-7); border-top: 1px solid var(--rule); }
+.kit__texts details { border-bottom: 1px solid var(--rule); }
+.kit__texts summary { cursor: pointer; min-height: 60px; display: flex; align-items: center; justify-content: space-between; gap: var(--s-4); font-size: var(--t-lead); list-style: none; }
+.kit__texts summary::-webkit-details-marker { display: none; }
+.kit__texts summary::after { content: "+"; font-family: var(--f-mono); color: var(--red); }
+.kit__texts details[open] summary::after { content: "–"; }
+.kit__texts details > div { display: grid; gap: 1em; max-width: 42rem; padding-bottom: var(--s-6); }
+@media (min-width: 640px) { .kit__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1000px) { .kit__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+
+.notebooks__foot { margin-top: var(--s-7); }
+
+/* ── Final words, then a proper footer ───────────────────────── */
+.reader { padding-bottom: var(--section-y); }
+.final { min-height: 0; padding: clamp(var(--s-10), 24vh, 260px) var(--gutter); }
+.foot { border-top: 1px solid var(--rule); padding-block: var(--s-9) var(--s-7); }
+.foot__grid { display: grid; gap: var(--s-7); }
+.foot__title { font-family: var(--f-display); font-size: var(--t-h2); line-height: 1; }
+.foot__mail { display: inline-block; margin-block: var(--s-5) var(--s-4); font-size: clamp(1.25rem, 1rem + 1.6vw, 2rem); overflow-wrap: anywhere; }
+.foot ul { display: grid; margin-top: var(--s-3); }
+.foot li a { display: inline-flex; align-items: center; min-height: 44px; }
+.foot__cols { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-6); }
+.foot__base { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--s-3) var(--s-6); margin-top: var(--s-8); padding-top: var(--s-5); border-top: 1px solid var(--rule); font-size: var(--t-small); color: var(--ink-mute); }
+.foot__base .final__back { margin-top: 0; }
+@media (min-width: 900px) { .foot__grid { grid-template-columns: 1fr 1fr; column-gap: var(--s-9); } }
+
+.fb-face--cover img { width: 100%; height: 100%; object-fit: cover; }
+
+/* ── Fine-tuning ─────────────────────────────────────────────── */
+.nobr { white-space: nowrap; }
+.btn-line::after { inset: 0; transform: none; }
+.btn-line:hover::after { transform: translate(4px, 4px); }
+.hero__cover { justify-content: stretch; }
+.hero__visual .hero__mark { flex-direction: column; left: -46%; bottom: 1%; }
+.hero__visual .hero__mark .hand { line-height: .85; }
+.hero__visual .hero__arrow { width: 44px; margin: 0 0 6px 30px; }
+@media (max-width: 899px) { .hero__moon-word { font-size: clamp(5rem, 29vw, 13rem); } }
+@media (min-width: 900px) {
+  .hero__visual .hero__mark { left: -37%; bottom: 0; }
+  .hero__visual .hero__arrow { width: 62px; margin: 0 0 8px 44px; }
+}
+.ed--main .ed__stage { padding-top: var(--s-7); }
+.ed .btn-ink { margin-top: auto; }
+@media (max-width: 639px) { .kit__thumb:has(p) { height: 130px; } }
+@media (min-width: 700px) and (max-width: 1099px) {
+  .ed__flag { right: auto; left: var(--s-5); transform: rotate(-5deg); }
+  .ed:not(.ed--main) { grid-template-rows: auto 1fr; }
+  .ed:not(.ed--main) .ed__stage { height: 340px; }
+}
+@media (min-width: 1100px) {
+  .ed-grid { grid-template-columns: 1.15fr 1fr 1fr; gap: var(--s-5); }
+  .ed { padding: var(--s-6); }
+  .ed__name { font-size: 2.25rem; }
+  .ed__price { font-size: 1.625rem; }
+  .ed--main .ed--soft-w { width: 224px; }
+  .ed--hard-w { width: 238px; }
+  .ed--screen-w { width: 172px; }
+}
+@media (max-width: 639px) { .hero__visual .hero__mark { left: -42%; } }
+@media (max-width: 639px) {
+  .kit__grid { grid-template-columns: 1fr 1fr; gap: var(--s-6) var(--s-4); }
+  .kit__thumb, .kit__thumb:has(p) { height: 170px; }
+}
+@media (max-width: 639px) { .kit__thumb img { height: 132px; width: auto; } }
   </style>
 
   <script>document.documentElement.classList.replace("no-js", "js");</script>
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "Book",
-    "name": "BEFORE ME, MOON",
-    "author": { "@type": "Person", "name": "Mike Ramírez" },
-    "genre": "Poetry",
-    "inLanguage": "en",
-    "bookEdition": "First digital edition",
-    "bookFormat": "https://schema.org/EBook",
-    "offers": {
-      "@type": "Offer",
-      "price": "9.99",
-      "priceCurrency": "EUR",
-      "availability": "https://schema.org/InStock",
-      "url": "https://payhip.com/b/4xL3e"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://beforememoon.com/#website",
+      "url": "https://beforememoon.com/",
+      "name": "BEFORE ME, MOON",
+      "description": "Official website of author Mike Ramírez",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://beforememoon.com/#mike-ramirez"
+      }
     },
-    "description": "Before I could name the world, I named the moon."
-  }
+    {
+      "@type": "Person",
+      "@id": "https://beforememoon.com/#mike-ramirez",
+      "name": "Mike Ramírez",
+      "url": "https://beforememoon.com/#author",
+      "image": "https://beforememoon.com/images/mike-ramirez-800.jpg",
+      "jobTitle": "Author",
+      "description": "Independent author, entrepreneur and creative from Groningen, the Netherlands. Author of BEFORE ME, MOON.",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "Groningen, the Netherlands"
+      },
+      "sameAs": [
+        "https://www.tiktok.com/@beforememoon.poems"
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://beforememoon.com/#the-book",
+      "name": "BEFORE ME, MOON",
+      "url": "https://beforememoon.com/",
+      "author": {
+        "@id": "https://beforememoon.com/#mike-ramirez"
+      },
+      "genre": [
+        "Poetry",
+        "Short prose"
+      ],
+      "inLanguage": "en",
+      "image": "https://beforememoon.com/images/cover-front-560.jpg",
+      "description": "BEFORE ME, MOON is a collection of 75 poems, fragments and short prose pieces exploring addiction, grief, memory, longing, identity, connection and recovery.",
+      "workExample": [
+        {
+          "@type": "Book",
+          "@id": "https://beforememoon.com/#paperback",
+          "name": "BEFORE ME, MOON",
+          "bookEdition": "Paperback",
+          "bookFormat": "https://schema.org/Paperback",
+          "inLanguage": "en",
+          "author": {
+            "@id": "https://beforememoon.com/#mike-ramirez"
+          },
+          "image": "https://beforememoon.com/images/cover-front-560.jpg",
+          "isbn": "9789403998503",
+          "numberOfPages": 113,
+          "datePublished": "2026-12-23",
+          "offers": {
+            "@type": "Offer",
+            "price": "18.99",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock",
+            "url": "https://publishnl.bookmundo.com/books/22134439"
+          }
+        },
+        {
+          "@type": "Book",
+          "@id": "https://beforememoon.com/#hardcover",
+          "name": "BEFORE ME, MOON",
+          "bookEdition": "Hardcover",
+          "bookFormat": "https://schema.org/Hardcover",
+          "inLanguage": "en",
+          "author": {
+            "@id": "https://beforememoon.com/#mike-ramirez"
+          },
+          "image": "https://beforememoon.com/images/cover-front-560.jpg",
+          "isbn": "9789403998459",
+          "numberOfPages": 113,
+          "datePublished": "2026-12-23",
+          "offers": {
+            "@type": "Offer",
+            "price": "33.01",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock",
+            "url": "https://publishnl.bookmundo.com/site/?r=userwebsite/bookdetails&id=22134424"
+          }
+        },
+        {
+          "@type": "Book",
+          "@id": "https://beforememoon.com/#ebook",
+          "name": "BEFORE ME, MOON",
+          "bookEdition": "First digital edition",
+          "bookFormat": "https://schema.org/EBook",
+          "inLanguage": "en",
+          "author": {
+            "@id": "https://beforememoon.com/#mike-ramirez"
+          },
+          "image": "https://beforememoon.com/images/cover-front-560.jpg",
+          "offers": {
+            "@type": "Offer",
+            "price": "9.99",
+            "priceCurrency": "EUR",
+            "availability": "https://schema.org/InStock",
+            "url": "https://payhip.com/b/4xL3e"
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
 </head>
 
@@ -1223,10 +1427,11 @@ em { font-style: italic; }
 
       <nav class="nav__links" id="nav-links" aria-label="Main">
         <ul>
-          <li><a class="pen-link" href="#book">Book</a></li>
+          <li><a class="pen-link" href="#editions">Editions</a></li>
           <li><a class="pen-link" href="#pages">Poems</a></li>
-          <li><a class="pen-link" href="#note">About</a></li>
-          <li><a class="pen-link pen-link--red" href="#waitlist">Waitlist</a></li>
+          <li><a class="pen-link" href="#author">Author</a></li>
+          <li><a class="pen-link" href="#trade">Bookstores, Publishers &amp; Press</a></li>
+          <li><a class="pen-link pen-link--red" href="#waitlist">Newsletter</a></li>
         </ul>
       </nav>
     </div>
@@ -1234,13 +1439,13 @@ em { font-style: italic; }
 
   <main id="main">
 
-    <!-- ═══════════════════════ 01 — COVER / HERO ═══════════════════════ -->
+    <!-- ═══════════════════════ 01 — HERO ═══════════════════════ -->
     <section class="hero page-sec" id="top" aria-labelledby="hero-title">
       <div class="hero__fold" aria-hidden="true"></div>
 
       <div class="hero__meta wrap">
-        <p class="meta">First edition / poetry collection</p>
-        <p class="meta">Out now — digital edition</p>
+        <p class="meta">Poetry &amp; short prose</p>
+        <p class="meta">Published December 23, 2026</p>
       </div>
 
       <div class="hero__cover wrap">
@@ -1249,9 +1454,10 @@ em { font-style: italic; }
           <span class="hero__moon-word">Moon</span>
         </h1>
 
-        <!-- Hand-drawn moon. It leans very slightly toward the cursor (script.js → initMoon). -->
-        <div class="hero__moon" id="hero-moon" aria-hidden="true">
-          <svg viewBox="0 0 200 200" class="moon-drawing">
+        <div class="hero__visual">
+          <!-- Hand-drawn moon. It leans very slightly toward the cursor (script → initMoon). -->
+          <div class="hero__moon" id="hero-moon" aria-hidden="true">
+            <svg viewBox="0 0 200 200" class="moon-drawing">
             <defs>
               <clipPath id="moon-shadow"><path d="M100 22a78 78 0 1 0 0 156a58 78 0 0 1 0-156z"/></clipPath>
             </defs>
@@ -1265,15 +1471,18 @@ em { font-style: italic; }
               <circle cx="116" cy="128" r="4" stroke-width=".8" opacity=".5"/>
             </g>
           </svg>
+          </div>
+          <a class="hero__book bk bk--soft" href="#editions">
+            <img src="images/cover-front-560.webp" srcset="images/cover-front-360.webp 360w, images/cover-front-560.webp 560w, images/cover-front-840.webp 840w" sizes="(min-width: 900px) 340px, 240px" width="560" height="878" fetchpriority="high" alt="Cover of BEFORE ME, MOON by Mike Ramírez: a small hand-drawn moon and one red line on cream paper. Choose your edition.">
+          </a>
+          <!-- The one red mark -->
+          <p class="hero__mark" aria-hidden="true">
+            <svg viewBox="0 0 90 70" class="hero__arrow">
+              <path filter="url(#pen-soft)" d="M84 64C60 58 30 40 10 8M10 8l2 15M10 8l14 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span class="hand">now on<br>paper.</span>
+          </p>
         </div>
-
-        <!-- The one red mark on the cover -->
-        <p class="hero__mark" aria-hidden="true">
-          <svg viewBox="0 0 90 70" class="hero__arrow">
-            <path filter="url(#pen-soft)" d="M84 64C60 58 30 40 10 8M10 8l2 15M10 8l14 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-          <span class="hand">first word.</span>
-        </p>
       </div>
 
       <div class="hero__foot wrap">
@@ -1283,15 +1492,93 @@ em { font-style: italic; }
         </div>
 
         <div class="hero__ctas">
-          <a class="btn-ink" href="#book">Get the ebook</a>
-          <a class="link-quiet pen-link" href="#pages">Read a page</a>
+          <a class="btn-ink" href="https://publishnl.bookmundo.com/books/22134439" target="_blank" rel="noopener">Buy the paperback · €18.99</a>
+          <a class="link-quiet pen-link" href="#editions">All editions</a>
         </div>
       </div>
 
       <p class="folio" aria-hidden="true">BEFORE ME, MOON / 01</p>
     </section>
 
-    <!-- ═══════════════════════ 02 — EPIGRAPH ═══════════════════════ -->
+    <!-- ═══════════════════════ 02 — CHOOSE YOUR EDITION ═══════════════════════
+         Prices checked on the shop pages on 23 December 2026.
+         If a price changes there, change it here, in the JSON-LD in <head>,
+         in the trade table, in the footer and in the files in /press. -->
+    <section class="editions page-sec" id="editions" aria-labelledby="editions-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="meta">Out now</p>
+          <h2 class="h2" id="editions-title">Choose Your Edition</h2>
+          <p class="lede">The same seventy-five pieces, in three forms.</p>
+        </div>
+
+        <div class="ed-grid">
+          <article class="ed ed--main" aria-labelledby="ed-pb">
+            <span class="ed__flag hand hand--red" aria-hidden="true">start here.</span>
+            <div class="ed__stage">
+              <span class="bk bk--soft ed--soft-w"><img src="images/cover-front-560.webp" srcset="images/cover-front-360.webp 360w, images/cover-front-560.webp 560w" sizes="270px" width="560" height="878" loading="lazy" alt="Paperback edition of BEFORE ME, MOON"></span>
+            </div>
+            <div class="ed__body">
+              <div class="ed__top"><h3 class="ed__name" id="ed-pb">Paperback</h3><p class="ed__price">€18.99</p></div>
+              <p class="ed__desc">The edition to carry, lend and write in. Matte cover, black-and-white interior.</p>
+              <dl class="spec">
+                <div><dt>Size</dt><dd>A5, 148 × 210 mm</dd></div>
+                <div><dt>Pages</dt><dd>113</dd></div>
+                <div><dt>Published</dt><dd>December 23, 2026</dd></div>
+                <div><dt>ISBN</dt><dd>9789403998503</dd></div>
+              </dl>
+              <a class="btn-ink" href="https://publishnl.bookmundo.com/books/22134439" target="_blank" rel="noopener" aria-label="Buy the paperback for €18.99 at Bookmundo">Buy the paperback</a>
+            </div>
+          </article>
+
+          <article class="ed" aria-labelledby="ed-hc">
+            <div class="ed__stage">
+              <span class="bk bk--hard ed--hard-w"><img src="images/cover-hardcover-560.webp" srcset="images/cover-hardcover-360.webp 360w, images/cover-hardcover-560.webp 560w" sizes="238px" width="560" height="840" loading="lazy" alt="Hardcover edition of BEFORE ME, MOON"></span>
+            </div>
+            <div class="ed__body">
+              <div class="ed__top"><h3 class="ed__name" id="ed-hc">Hardcover</h3><p class="ed__price">€33.01</p></div>
+              <p class="ed__desc">The premium edition. Larger, bound in boards, made to stay on the shelf.</p>
+              <dl class="spec">
+                <div><dt>Size</dt><dd>155 × 235 mm</dd></div>
+                <div><dt>Pages</dt><dd>113</dd></div>
+                <div><dt>Published</dt><dd>December 23, 2026</dd></div>
+                <div><dt>ISBN</dt><dd>9789403998459</dd></div>
+              </dl>
+              <a class="btn-ink btn-line" href="https://publishnl.bookmundo.com/site/?r=userwebsite/bookdetails&amp;id=22134424" target="_blank" rel="noopener" aria-label="Buy the hardcover for €33.01 at Bookmundo">Buy the hardcover</a>
+            </div>
+          </article>
+
+          <article class="ed" aria-labelledby="ed-eb">
+            <div class="ed__stage">
+              <span class="bk bk--screen ed--screen-w"><img src="images/cover-front-360.webp" width="360" height="564" loading="lazy" alt="E-book edition of BEFORE ME, MOON on a reading screen"></span>
+            </div>
+            <div class="ed__body">
+              <div class="ed__top"><h3 class="ed__name" id="ed-eb">E-book</h3><p class="ed__price">€9.99</p></div>
+              <p class="ed__desc">For tonight. Both files are ready straight after checkout.</p>
+              <dl class="spec">
+                <div><dt>Format</dt><dd>PDF + EPUB</dd></div>
+                <div><dt>Edition</dt><dd>First digital edition</dd></div>
+                <div><dt>Delivery</dt><dd>Instant download</dd></div>
+                <div><dt>Language</dt><dd>English</dd></div>
+              </dl>
+              <!-- Payhip checkout. Product page: https://payhip.com/b/4xL3e -->
+              <a class="btn-ink btn-line" href="https://payhip.com/buy?link=4xL3e" aria-label="Buy the e-book for €9.99 at Payhip">Buy the e-book</a>
+            </div>
+          </article>
+        </div>
+
+        <p class="small ed-note">The paperback and hardcover are sold by Bookmundo. Their shop page is in Dutch: “Koop nu” means “Buy now”. The <span class="nobr">e-book</span> is sold through Payhip.</p>
+
+        <!-- Filled by the script from RETAILERS, only with listings that have been checked. -->
+        <div class="retailers" id="retailers" hidden>
+          <h3 class="meta">Also available at</h3>
+          <ul></ul>
+        </div>
+      </div>
+      <p class="folio" aria-hidden="true">BEFORE ME, MOON / 02</p>
+    </section>
+
+    <!-- ═══════════════════════ 03 — EPIGRAPH ═══════════════════════ -->
     <section class="epigraph page-sec" aria-label="Epigraph">
       <svg class="epigraph__flight" viewBox="0 0 600 160" aria-hidden="true">
         <path class="draw" filter="url(#pen-soft)" d="M8 140C120 120 160 40 260 60s150 70 230 20 70-50 96-62" fill="none" stroke="#111" stroke-width="1" stroke-dasharray="2 7" stroke-linecap="round"/>
@@ -1310,10 +1597,75 @@ em { font-style: italic; }
         <p class="reveal epigraph__last">But they come back anyway.”</p>
       </blockquote>
 
-      <p class="folio" aria-hidden="true">BEFORE ME, MOON / 02</p>
+      <p class="folio" aria-hidden="true">BEFORE ME, MOON / 03</p>
     </section>
 
-    <!-- ═══════════════════════ 03 — PAGES (featured poetry) ═══════════════════════
+    <!-- ═══════════════════════ 04 — ABOUT THE COLLECTION ═══════════════════════ -->
+    <section class="collection page-sec" id="book" aria-labelledby="collection-title">
+      <div class="wrap collection__grid">
+        <div class="sec-head">
+          <p class="meta">About the collection</p>
+          <h2 class="h2" id="collection-title">Seventy-five pieces.</h2>
+        </div>
+        <p class="collection__lead"><span class="smallcaps">Before Me, Moon</span> is a collection of 75 poems, fragments and short prose pieces exploring addiction, grief, memory, longing, identity, connection and recovery.</p>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════ 05 — BACK COVER COPY ═══════════════════════ -->
+    <section class="blurb page-sec" aria-labelledby="blurb-title">
+      <div class="wrap blurb__grid">
+        <h2 class="blurb__open" id="blurb-title">
+          <span class="reveal">Some people inherit a home.</span>
+          <span class="reveal">Others spend their whole lives trying to remember the way back.</span>
+        </h2>
+
+        <div class="blurb__body">
+          <p class="reveal"><span class="smallcaps">Before Me, Moon</span> moves through hospital rooms, empty streets, addiction, childhood, love, memory, freedom and the strange places a mind can go when nobody else is awake.</p>
+          <p class="reveal">Written from notebooks rather than explanations, these poems do not ask to be understood perfectly.</p>
+          <p class="reveal blurb__turn">They ask to be entered.</p>
+          <ul class="blurb__list">
+            <li class="reveal">There are doors that keep moving.</li>
+            <li class="reveal">Rooms that remember bodies.</li>
+            <li class="reveal">Files that remember older versions of people.</li>
+          </ul>
+          <p class="reveal">And somewhere above all of it, the moon keeps watching without asking for proof.</p>
+          <p class="reveal">This is not a book about having survived everything.</p>
+        </div>
+      </div>
+
+      <p class="blurb__close wrap reveal">
+        It is about <span class="blurb__strong">still being here when the page turns.</span>
+      </p>
+
+      <p class="folio" aria-hidden="true">BEFORE ME, MOON / 05</p>
+    </section>
+
+    <!-- ═══════════════════════ 06 — A NOTE BEFORE YOU READ ═══════════════════════ -->
+    <section class="note page-sec" id="note" aria-labelledby="note-title">
+      <article class="book-page">
+        <h2 class="book-page__title" id="note-title">A Note Before You Read</h2>
+        <div class="book-page__body">
+          <p>I didn’t write these poems to explain myself.</p>
+          <p>Most of them were written before I fully understood what they meant. Some are memories. Some are things that happened. Some are distortions, daydreams, fears, places, people, or feelings I could only understand after putting them on paper.</p>
+          <p>Not every line is literal.</p>
+          <p>Not every metaphor belongs to only one thing.</p>
+          <p>The moon keeps returning because some things can witness you without interrupting you.</p>
+          <p>I don’t believe a poem has one correct meaning. I know what some of these words mean to me, but once you read them, they might start meaning something completely different to you.</p>
+          <p>That doesn’t make either of us wrong.</p>
+          <p class="book-page__last">Sometimes the page knows before the writer does.</p>
+          <p class="book-page__sign">— Mike Ramírez</p>
+        </div>
+      </article>
+      <p class="folio" aria-hidden="true">BEFORE ME, MOON / 06</p>
+    </section>
+
+    <!-- ═══════════════════════ INTERLUDE — one line, large ═══════════════════════ -->
+    <section class="interlude" aria-label="From poem 33, Efface">
+      <p class="interlude__line reveal">Time tried to efface me<br>but <span class="circle-red">forgot the corners.</span></p>
+      <p class="meta interlude__src reveal">Poem 33 — Efface</p>
+    </section>
+
+    <!-- ═══════════════════════ 07 — PAGES (featured poetry) ═══════════════════════
          Excerpts are quoted from the working manuscript. Add or change pages by
          copying an <article class="ms-page"> block. Keep data-no = the poem number. -->
     <section class="pages page-sec" id="pages" aria-labelledby="pages-title">
@@ -1399,116 +1751,10 @@ em { font-style: italic; }
         </div>
       </div>
 
-      <p class="folio" aria-hidden="true">BEFORE ME, MOON / 03</p>
+      <p class="folio" aria-hidden="true">BEFORE ME, MOON / 07</p>
     </section>
 
-    <!-- ═══════════════════════ 04 — BACK COVER COPY ═══════════════════════ -->
-    <section class="blurb page-sec" aria-labelledby="blurb-title">
-      <div class="wrap blurb__grid">
-        <h2 class="blurb__open" id="blurb-title">
-          <span class="reveal">Some people inherit a home.</span>
-          <span class="reveal">Others spend their whole lives trying to remember the way back.</span>
-        </h2>
-
-        <div class="blurb__body">
-          <p class="reveal"><span class="smallcaps">Before Me, Moon</span> moves through hospital rooms, empty streets, addiction, childhood, love, memory, freedom and the strange places a mind can go when nobody else is awake.</p>
-          <p class="reveal">Written from notebooks rather than explanations, these poems do not ask to be understood perfectly.</p>
-          <p class="reveal blurb__turn">They ask to be entered.</p>
-          <ul class="blurb__list">
-            <li class="reveal">There are doors that keep moving.</li>
-            <li class="reveal">Rooms that remember bodies.</li>
-            <li class="reveal">Files that remember older versions of people.</li>
-          </ul>
-          <p class="reveal">And somewhere above all of it, the moon keeps watching without asking for proof.</p>
-          <p class="reveal">This is not a book about having survived everything.</p>
-        </div>
-      </div>
-
-      <p class="blurb__close wrap reveal">
-        It is about <span class="blurb__strong">still being here when the page turns.</span>
-      </p>
-
-      <p class="folio" aria-hidden="true">BEFORE ME, MOON / 04</p>
-    </section>
-
-    <!-- ═══════════════════════ 05 — A NOTE BEFORE YOU READ ═══════════════════════ -->
-    <section class="note page-sec" id="note" aria-labelledby="note-title">
-      <article class="book-page">
-        <h2 class="book-page__title" id="note-title">A Note Before You Read</h2>
-        <div class="book-page__body">
-          <p>I didn’t write these poems to explain myself.</p>
-          <p>Most of them were written before I fully understood what they meant. Some are memories. Some are things that happened. Some are distortions, daydreams, fears, places, people, or feelings I could only understand after putting them on paper.</p>
-          <p>Not every line is literal.</p>
-          <p>Not every metaphor belongs to only one thing.</p>
-          <p>The moon keeps returning because some things can witness you without interrupting you.</p>
-          <p>I don’t believe a poem has one correct meaning. I know what some of these words mean to me, but once you read them, they might start meaning something completely different to you.</p>
-          <p>That doesn’t make either of us wrong.</p>
-          <p class="book-page__last">Sometimes the page knows before the writer does.</p>
-          <p class="book-page__sign">— Mike Ramírez</p>
-        </div>
-      </article>
-      <p class="folio" aria-hidden="true">BEFORE ME, MOON / 05</p>
-    </section>
-
-    <!-- ═══════════════════════ INTERLUDE — one line, large ═══════════════════════ -->
-    <section class="interlude" aria-label="From poem 33, Efface">
-      <p class="interlude__line reveal">Time tried to efface me<br>but <span class="circle-red">forgot the corners.</span></p>
-      <p class="meta interlude__src reveal">Poem 33 — Efface</p>
-    </section>
-
-    <!-- ═══════════════════════ 06 — MANUSCRIPT / NOTEBOOKS ═══════════════════════ -->
-    <section class="notebooks page-sec" aria-labelledby="notebooks-title">
-      <div class="wrap notebooks__head">
-        <p class="meta">Where it started</p>
-        <h2 class="h2" id="notebooks-title">Written by hand first.</h2>
-        <p class="lede">Every poem began in an A5 notebook, signed M.R., with a date and a time.</p>
-      </div>
-
-      <div class="wrap notebooks__table">
-        <!-- ┌────────────────────────────────────────────────────────────┐
-             │ PLACEHOLDER NOTEBOOK CARDS                                 │
-             │ Replace each .nb-card's inner content with a real scan:    │
-             │   <img src="scans/page-01.jpg" alt="Handwritten page of    │
-             │        the poem ‘…’" loading="lazy">                        │
-             │ Keep the .nb-card wrapper so the tilt + tape stay.         │
-             └────────────────────────────────────────────────────────────┘ -->
-        <figure class="nb-card nb-card--a reveal">
-          <span class="tape" aria-hidden="true"></span>
-          <span class="nb-card__date">— . — . — &nbsp;·&nbsp; — : —</span>
-          <p class="nb-card__lines hand hand--blue">I wish I wrote<br>the way I thought;</p>
-          <svg class="nb-card__scribble" viewBox="0 0 220 30" aria-hidden="true"><path filter="url(#pen-soft)" d="M4 16c18-10 30 8 46-2s28 10 44 0 30 8 46-2 28 8 46-2 22 6 30 0" fill="none" stroke="#23408E" stroke-width="2.2" stroke-linecap="round"/></svg>
-          <figcaption class="nb-card__cap">Poem 31 — Written Manuscript <span class="nb-card__ph">placeholder · scan coming</span></figcaption>
-        </figure>
-
-        <figure class="nb-card nb-card--b reveal">
-          <span class="tape tape--right" aria-hidden="true"></span>
-          <span class="nb-card__date">— . — . — &nbsp;·&nbsp; — : —</span>
-          <svg class="nb-card__moon" viewBox="0 0 60 60" aria-hidden="true"><path filter="url(#pen-soft)" d="M38 8a24 24 0 1 0 16 36A20 20 0 1 1 38 8z" fill="none" stroke="#23408E" stroke-width="1.6" stroke-linejoin="round"/></svg>
-          <p class="nb-card__lines hand hand--blue">Not the moon.<br>But it knows.</p>
-          <p class="nb-card__sig hand hand--blue">— M.R</p>
-          <figcaption class="nb-card__cap">Poem 22 — Prisions Butter Fly <span class="nb-card__ph">placeholder · scan coming</span></figcaption>
-        </figure>
-
-        <figure class="nb-card nb-card--c reveal">
-          <span class="tape" aria-hidden="true"></span>
-          <span class="nb-card__date">— . — . — &nbsp;·&nbsp; — : —</span>
-          <p class="nb-card__lines hand hand--blue">The only home I know is the space between the letters I write daily.</p>
-          <figcaption class="nb-card__cap">Poem 27 — Black Point <span class="nb-card__ph">placeholder · scan coming</span></figcaption>
-        </figure>
-
-        <figure class="nb-card nb-card--d reveal">
-          <span class="tape tape--right" aria-hidden="true"></span>
-          <span class="nb-card__date">— . — . — &nbsp;·&nbsp; — : —</span>
-          <p class="nb-card__lines hand hand--blue">But the sentences<br>continue.</p>
-          <svg class="nb-card__tick" viewBox="0 0 40 30" aria-hidden="true"><path filter="url(#pen-soft)" d="M4 16l10 9L36 4" fill="none" stroke="#A3201B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <figcaption class="nb-card__cap">Poem 09 — Borrowed Electricity <span class="nb-card__ph">placeholder · scan coming</span></figcaption>
-        </figure>
-      </div>
-
-      <p class="folio" aria-hidden="true">BEFORE ME, MOON / 06</p>
-    </section>
-
-    <!-- ═══════════════════════ 07 — OPEN THE BOOK (interactive preview) ═══════════════════════
+    <!-- ═══════════════════════ 08 — OPEN THE BOOK (interactive preview) ═══════════════════════
          A small book people can open and leaf through. They pick one of the
          free poems from the contents page; the poem is laid out over as many
          pages as it needs (automatically, on every screen size).
@@ -1611,108 +1857,218 @@ Just wanna be pure.
 
         </div>
 
-        <!-- Front cover of the mini book (same artwork as the Book section) -->
+        <!-- Front cover of the mini book (the real cover) -->
         <template id="fb-cover-tpl">
-          <div class="cover-art" role="img" aria-label="Cover: BEFORE ME, MOON by Mike Ramírez">
-            <span class="cover-art__before">BEFORE ME,</span>
-            <svg class="cover-art__moon" viewBox="0 0 60 60" aria-hidden="true">
-              <g filter="url(#pen-soft)" fill="none" stroke="#111" stroke-width="1.1" stroke-linecap="round">
-                <circle cx="30" cy="30" r="22"/>
-                <path d="M18 14c-6 8-7 22 1 31M23 11c-7 9-8 25 1 37" opacity=".6"/>
-              </g>
-            </svg>
-            <span class="cover-art__moon-word">MOON</span>
-            <span class="cover-art__author">Mike Ramírez</span>
-            <svg class="cover-art__scratch" viewBox="0 0 200 20" aria-hidden="true" preserveAspectRatio="none"><path filter="url(#pen-soft)" d="M2 12C50 6 120 16 198 7" fill="none" stroke="#A3201B" stroke-width="1.4" stroke-linecap="round"/></svg>
-          </div>
+          <img src="images/cover-front-840.webp" width="840" height="1317" alt="Cover: BEFORE ME, MOON by Mike Ramírez">
         </template>
 
-        <!-- BUY (Payhip — same checkout and price as the Book section) -->
+        <!-- BUY -->
         <div class="openbook__buy">
-          <a class="btn-ink" href="https://payhip.com/buy?link=4xL3e">Continue reading — €9.99</a>
-          <p class="small">75 original poems. PDF + EPUB. Instant digital access.</p>
+          <a class="btn-ink" href="https://publishnl.bookmundo.com/books/22134439" target="_blank" rel="noopener">Continue on paper · €18.99</a>
+          <p class="small">Or keep reading tonight: <a class="txt-link" href="https://payhip.com/buy?link=4xL3e">the e-book, €9.99</a>. PDF + EPUB.</p>
         </div>
       </div>
 
-      <p class="folio" aria-hidden="true">BEFORE ME, MOON / 07</p>
-    </section>
-
-    <!-- ═══════════════════════ 08 — THE BOOK ═══════════════════════ -->
-    <section class="book page-sec" id="book" aria-labelledby="book-title">
-      <div class="wrap book__grid">
-        <div class="book__stage">
-          <!-- CSS book mockup.
-               When the final cover exists: put <img src="cover.jpg" alt="Cover of BEFORE ME, MOON">
-               inside .mock__front (replacing .cover-art) — the depth and shadow stay. -->
-          <div class="mock" id="mock">
-            <div class="mock__pages" aria-hidden="true"></div>
-            <div class="mock__front">
-              <div class="cover-art" role="img" aria-label="Cover: BEFORE ME, MOON by Mike Ramírez, with a small hand-drawn moon">
-                <span class="cover-art__before">BEFORE ME,</span>
-                <svg class="cover-art__moon" viewBox="0 0 60 60" aria-hidden="true">
-                  <g filter="url(#pen-soft)" fill="none" stroke="#111" stroke-width="1.1" stroke-linecap="round">
-                    <circle cx="30" cy="30" r="22"/>
-                    <path d="M18 14c-6 8-7 22 1 31M23 11c-7 9-8 25 1 37" opacity=".6"/>
-                  </g>
-                </svg>
-                <span class="cover-art__moon-word">MOON</span>
-                <span class="cover-art__author">Mike Ramírez</span>
-                <svg class="cover-art__scratch" viewBox="0 0 200 20" aria-hidden="true" preserveAspectRatio="none"><path filter="url(#pen-soft)" d="M2 12C50 6 120 16 198 7" fill="none" stroke="#A3201B" stroke-width="1.4" stroke-linecap="round"/></svg>
-              </div>
-            </div>
-            <div class="mock__spine" aria-hidden="true"></div>
-          </div>
-          <div class="mock__shadow" aria-hidden="true"></div>
-        </div>
-
-        <div class="book__text">
-          <p class="meta">The book — out now</p>
-          <h2 class="h2" id="book-title">Some books tell you a story.</h2>
-          <p class="sale__open">Others give words to the things you never knew how to explain.</p>
-
-          <div class="sale__body">
-            <p><span class="smallcaps">Before Me, Moon</span> is a collection of 75 original poems in English, each one first written by hand in a notebook.</p>
-            <p>Memory, identity, love, loss and freedom — set down personally, unfiltered, and sometimes uncomfortably close.</p>
-            <p>There is no single correct way to read them. A line may come to mean something to you that it never meant to the person who wrote it.</p>
-            <p class="sale__last">An independent collection. No chapters. Just the pages.</p>
-          </div>
-
-          <dl class="spec">
-            <div><dt>Edition</dt><dd>First digital edition</dd></div>
-            <div><dt>Format</dt><dd>Ebook — PDF + EPUB</dd></div>
-            <div><dt>Poems</dt><dd>75 original poems</dd></div>
-            <div><dt>Language</dt><dd>English</dd></div>
-            <div><dt>Paperback</dt><dd class="spec__tbd">Coming later</dd></div>
-          </dl>
-
-          <!-- ═══════════ BUY THE EBOOK (Payhip) ═══════════
-               The button goes straight to Payhip checkout.
-               Product page: https://payhip.com/b/4xL3e
-               Price: €9.99 — if it ever changes, change it in Payhip AND here. -->
-          <div class="buy">
-            <div class="buy__actions">
-              <a class="btn-ink" href="https://payhip.com/buy?link=4xL3e">Buy the ebook · €9.99</a>
-              <a class="link-quiet pen-link" href="#pages">Read a fragment first</a>
-            </div>
-            <p class="small">Secure checkout via Payhip. PDF + EPUB, instant download.</p>
-            <p class="small">Waiting for the paperback? <a class="buy__wl" href="#waitlist">Join the waitlist.</a></p>
-          </div>
-        </div>
-      </div>
       <p class="folio" aria-hidden="true">BEFORE ME, MOON / 08</p>
     </section>
 
-    <!-- ═══════════════════════ 09 — WAITLIST ═══════════════════════ -->
+    <!-- ═══════════════════════ 09 — MANUSCRIPT / NOTEBOOKS ═══════════════════════ -->
+    <section class="notebooks page-sec" aria-labelledby="notebooks-title">
+      <div class="wrap notebooks__head">
+        <p class="meta">Where it started</p>
+        <h2 class="h2" id="notebooks-title">Written by hand first.</h2>
+        <p class="lede">Every poem began in an A5 notebook, signed M.R., with a date and a time.</p>
+      </div>
+
+      <div class="wrap notebooks__table">
+        <!-- Lines set in type. To show a real scan, put an <img> inside .nb-card. -->
+        <figure class="nb-card nb-card--a reveal">
+          <span class="tape" aria-hidden="true"></span>
+          <p class="nb-card__lines hand hand--blue">I wish I wrote<br>the way I thought;</p>
+          <svg class="nb-card__scribble" viewBox="0 0 220 30" aria-hidden="true"><path filter="url(#pen-soft)" d="M4 16c18-10 30 8 46-2s28 10 44 0 30 8 46-2 28 8 46-2 22 6 30 0" fill="none" stroke="#23408E" stroke-width="2.2" stroke-linecap="round"/></svg>
+          <figcaption class="nb-card__cap">Poem 31 — Written Manuscript</figcaption>
+        </figure>
+
+        <figure class="nb-card nb-card--b reveal">
+          <span class="tape tape--right" aria-hidden="true"></span>
+          <svg class="nb-card__moon" viewBox="0 0 60 60" aria-hidden="true"><path filter="url(#pen-soft)" d="M38 8a24 24 0 1 0 16 36A20 20 0 1 1 38 8z" fill="none" stroke="#23408E" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <p class="nb-card__lines hand hand--blue">Not the moon.<br>But it knows.</p>
+          <p class="nb-card__sig hand hand--blue">— M.R</p>
+          <figcaption class="nb-card__cap">Poem 22 — Prisions Butter Fly</figcaption>
+        </figure>
+
+        <figure class="nb-card nb-card--c reveal">
+          <span class="tape" aria-hidden="true"></span>
+          <p class="nb-card__lines hand hand--blue">The only home I know is the space between the letters I write daily.</p>
+          <figcaption class="nb-card__cap">Poem 27 — Black Point</figcaption>
+        </figure>
+
+        <figure class="nb-card nb-card--d reveal">
+          <span class="tape tape--right" aria-hidden="true"></span>
+          <p class="nb-card__lines hand hand--blue">But the sentences<br>continue.</p>
+          <svg class="nb-card__tick" viewBox="0 0 40 30" aria-hidden="true"><path filter="url(#pen-soft)" d="M4 16l10 9L36 4" fill="none" stroke="#A3201B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <figcaption class="nb-card__cap">Poem 09 — Borrowed Electricity</figcaption>
+        </figure>
+      </div>
+
+      <p class="wrap small notebooks__foot">Lines from the book, set in type. These are not scans.</p>
+
+      <p class="folio" aria-hidden="true">BEFORE ME, MOON / 09</p>
+    </section>
+
+    <!-- ═══════════════════════ 10 — THE PERSON BEHIND THE PAGES ═══════════════════════ -->
+    <section class="author page-sec" id="author" aria-labelledby="author-title">
+      <div class="wrap author__grid">
+        <figure class="author__photo">
+          <picture>
+            <source type="image/webp" srcset="images/mike-ramirez-480.webp 480w, images/mike-ramirez-800.webp 800w, images/mike-ramirez-1000.webp 1000w" sizes="(min-width: 900px) 440px, 90vw">
+            <img src="images/mike-ramirez-800.jpg" width="800" height="1000" loading="lazy" alt="Mike Ramírez seen from behind among white columns, both thumbs pointing at the words TRUE STORY on the back of a white T-shirt">
+          </picture>
+          <figcaption class="meta"><span>Mike Ramírez</span><span>21, Groningen</span></figcaption>
+        </figure>
+
+        <div class="author__body">
+          <p class="meta">About the author</p>
+          <h2 class="h2" id="author-title">The person behind the pages.</h2>
+          <p class="author__first">Mike Ramírez is an independent author, entrepreneur and creative, twenty-one years old and based in Groningen, the Netherlands.</p>
+          <p>Having experienced heroin addiction, Mike began rebuilding his life through recovery, creativity, writing and entrepreneurship. Began, not finished.</p>
+          <p>Writing became a way to give language to experiences that were difficult to understand, let alone explain. The poems came by hand first, in A5 notebooks. Most were written before he fully understood what they meant.</p>
+          <blockquote class="author__quote"><p>“Writing became the place where I stopped having to translate perfectly.”</p></blockquote>
+          <p><span class="smallcaps">Before Me, Moon</span> brings together seventy-five pieces of that process. It is not a polished account of recovery, but an intimate collection of moments, contradictions, memories and emotions.</p>
+          <p>The title is older than the book. <em>Moon</em> is one of the first words he remembers making his own. He never chose it as a symbol; he kept finding his way back to it, and years later the poems did too.</p>
+          <p>Today, he builds businesses, develops software, explores design and technology, and creates work that reflects both his past and the person he is becoming.</p>
+          <p><a class="link-quiet pen-link" href="#trade">Invite Mike to read or talk</a></p>
+        </div>
+      </div>
+      <p class="folio" aria-hidden="true">BEFORE ME, MOON / 10</p>
+    </section>
+
+    <!-- ═══════════════════════ 11 — TO THE PERSON HOLDING THIS BOOK ═══════════════════════ -->
+    <section class="reader page-sec" aria-labelledby="reader-title">
+      <div class="wrap-narrow">
+        <h2 class="meta reader__title" id="reader-title">To the person holding this book</h2>
+        <div class="reader__body">
+          <p class="reveal">Someone once told me I shouldn’t put all of my poems online.</p>
+          <p class="reveal reader__quote">“That’s too good to read for free.”</p>
+          <p class="reveal">I laughed, but I kept the sentence.</p>
+          <p class="reveal">So if you bought this book, borrowed it, shared a page with someone, waited for it, supported it, or simply made it this far:</p>
+          <p class="reveal reader__thanks">thank you.</p>
+          <p class="reveal">A book only needs one person to write it.</p>
+          <p class="reveal">But it needs someone else to become real.</p>
+        </div>
+      </div>
+      <p class="folio" aria-hidden="true">BEFORE ME, MOON / 11</p>
+    </section>
+
+    <!-- ═══════════════════════ 12 — BOOKSTORES, PUBLISHERS & PRESS ═══════════════════════ -->
+    <section class="trade page-sec" id="trade" aria-labelledby="trade-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <p class="meta">For the trade</p>
+          <h2 class="h2" id="trade-title">Bookstores, Publishers &amp;&nbsp;Press</h2>
+          <p class="lede">For booksellers, publishers, literary agents, journalists, poetry organisations, festivals and podcast hosts. You write to the author directly.</p>
+        </div>
+
+        <div class="trade__grid">
+          <div class="sheet">
+            <h3 class="trade__h3">Title information</h3>
+            <dl class="spec">
+              <div><dt>Title</dt><dd>BEFORE ME, MOON</dd></div>
+              <div><dt>Author</dt><dd>Mike Ramírez</dd></div>
+              <div><dt>Language</dt><dd>English</dd></div>
+              <div><dt>Genre</dt><dd>Contemporary poetry and short prose</dd></div>
+              <div><dt>Published</dt><dd>December 23, 2026</dd></div>
+              <div><dt>Paperback</dt><dd>ISBN 9789403998503<br>A5, 148 × 210 mm, 113 pages<br>€18.99</dd></div>
+              <div><dt>Hardcover</dt><dd>ISBN 9789403998459<br>155 × 235 mm, 113 pages<br>€33.01</dd></div>
+              <div><dt>E-book</dt><dd>PDF + EPUB, via Payhip<br>€9.99</dd></div>
+              <div><dt>Bookmundo</dt><dd>Paperback and hardcover available now</dd></div>
+              <div><dt>Centraal Boekhuis</dt><dd>Distribution being processed</dd></div>
+            </dl>
+          </div>
+
+          <div class="trade__side">
+            <div>
+              <h3 class="trade__h3">Stocking the book</h3>
+              <p>Bookstores, independent or part of a chain, are welcome to enquire about stocking <span class="smallcaps">Before Me, Moon</span>. Distribution through the selected retail channels is currently being processed. Until that is complete, write to Mike directly.</p>
+            </div>
+            <div>
+              <h3 class="trade__h3">Open to</h3>
+              <ul class="opps">
+                <li><strong>Retail stocking</strong><span>Paperback and hardcover, for bookstores of any size.</span></li>
+                <li><strong>Author interviews</strong><span>Print, radio, podcast and online.</span></li>
+                <li><strong>Poetry readings</strong><span>Festivals, open stages and literary evenings.</span></li>
+                <li><strong>Book signings</strong><span>In store or as part of an event.</span></li>
+                <li><strong>Literary collaborations</strong><span>With writers, artists, magazines and organisations.</span></li>
+                <li><strong>Publishing opportunities</strong><span>Conversations with publishers and literary agents.</span></li>
+              </ul>
+            </div>
+            <div class="trade__ctas">
+              <a class="btn-ink" href="mailto:mxramirez@pm.me?subject=Stocking%20BEFORE%20ME%2C%20MOON">Bookstore enquiry</a>
+              <a class="btn-ink btn-line" href="mailto:mxramirez@pm.me?subject=Press%20or%20interview%20request%3A%20BEFORE%20ME%2C%20MOON">Press &amp; interviews</a>
+              <a class="btn-ink btn-line" href="mailto:mxramirez@pm.me?subject=Publishing%20or%20event%20enquiry%3A%20Mike%20Ram%C3%ADrez">Publishing &amp; events</a>
+            </div>
+            <p class="small">Or copy the address: <a class="txt-link" href="mailto:mxramirez@pm.me">mxramirez@pm.me</a></p>
+          </div>
+        </div>
+
+        <!-- ── Digital press kit: files live in /press ── -->
+        <div class="kit" id="press-kit">
+          <div class="kit__head">
+            <div class="sec-head">
+              <h3 class="trade__h3">Digital press kit</h3>
+              <p class="small">For use in coverage of the book. Please credit Mike Ramírez.</p>
+            </div>
+            <a class="btn-ink" href="press/before-me-moon-press-kit.zip" download>Download all (ZIP)</a>
+          </div>
+
+          <div class="kit__grid">
+            <div class="kit__item">
+              <div class="kit__thumb"><img src="images/cover-hardcover-360.webp" width="360" height="540" loading="lazy" alt=""></div>
+              <h4>Book cover</h4>
+              <p class="small">JPG, 1024 × 1536 px</p>
+              <a class="link-quiet pen-link" href="press/before-me-moon-cover.jpg" download aria-label="Download the book cover">Download</a>
+            </div>
+            <div class="kit__item">
+              <div class="kit__thumb"><img src="images/mike-ramirez-480.webp" width="480" height="600" loading="lazy" alt=""></div>
+              <h4>Author photograph</h4>
+              <p class="small">JPG, 1000 × 1770 px, colour</p>
+              <a class="link-quiet pen-link" href="press/mike-ramirez-author-photo.jpg" download aria-label="Download the author photograph">Download</a>
+            </div>
+            <div class="kit__item">
+              <div class="kit__thumb" aria-hidden="true"><p>One page,<br>all the facts</p></div>
+              <h4>Press sheet</h4>
+              <p class="small">PDF. Description, biography, ISBNs, prices and contact.</p>
+              <a class="link-quiet pen-link" href="press/before-me-moon-press-sheet.pdf" download aria-label="Download the press sheet">Download</a>
+            </div>
+            <div class="kit__item">
+              <div class="kit__thumb" aria-hidden="true"><p>Texts<br>to copy</p></div>
+              <h4>Biographies &amp; description</h4>
+              <p class="small">Plain text, ready to paste.</p>
+              <a class="link-quiet pen-link" href="press/before-me-moon-press-texts.txt" download aria-label="Download the biographies and book description">Download</a>
+            </div>
+          </div>
+
+          <div class="kit__texts">
+            <details><summary>Short author biography</summary><div><p>Mike Ramírez (21) is an independent author, entrepreneur and creative from Groningen, the Netherlands. Having experienced heroin addiction, he began rebuilding his life through recovery, creativity, writing and entrepreneurship. BEFORE ME, MOON is a collection of 75 poems, fragments and short prose pieces from that process.</p></div></details>
+            <details><summary>Extended author biography</summary><div><p>Mike Ramírez (21) is an independent author, entrepreneur and creative from Groningen, the Netherlands.</p><p>Having experienced heroin addiction, Mike began rebuilding his life through recovery, creativity, writing and entrepreneurship. Today, he builds businesses, develops software, explores design and technology, and creates work that reflects both his past and the person he is becoming.</p><p>Writing became a way to give language to experiences that were difficult to understand, let alone explain. BEFORE ME, MOON brings together 75 pieces of that process. It is not a polished account of recovery, but an intimate collection of moments, contradictions, memories and emotions.</p></div></details>
+            <details><summary>Book description</summary><div><p>BEFORE ME, MOON is a collection of 75 poems, fragments and short prose pieces exploring addiction, grief, memory, longing, identity, connection and recovery.</p><p>Moving between moments of clarity and confusion, Mike Ramírez captures the contradictions of being human through an intimate, unfiltered voice. These are not poems written to explain everything. They are traces of moments, thoughts and feelings that needed somewhere to exist.</p><p>This is not a book about having survived everything. It is about still being here when the page turns.</p></div></details>
+          </div>
+        </div>
+      </div>
+      <p class="folio" aria-hidden="true">BEFORE ME, MOON / 12</p>
+    </section>
+
+    <!-- ═══════════════════════ 13 — NEWSLETTER (MailerLite form “Waitlist”; the ids stay the same) ═══════════════════════ -->
     <section class="waitlist page-sec" id="waitlist" aria-labelledby="waitlist-title">
       <div class="wrap waitlist__grid">
         <div class="waitlist__text">
-          <h2 class="waitlist__title" id="waitlist-title">Be there before the first page turns.</h2>
-          <p class="lede">The ebook is out. Join the list to hear first when the physical edition of <span class="smallcaps">Before Me, Moon</span> is ready.</p>
+          <h2 class="waitlist__title" id="waitlist-title">Be there when the next page turns.</h2>
+          <p class="lede"><span class="smallcaps">Before Me, Moon</span> is on paper now. Leave your address to hear where the book goes from here.</p>
           <p class="meta waitlist__get">Get notified about</p>
           <ul class="ticks">
-            <li>the physical edition</li>
-            <li>pre-orders</li>
-            <li>release updates</li>
+            <li>new bookstores</li>
+            <li>readings and signings</li>
+            <li>new editions</li>
           </ul>
         </div>
 
@@ -1744,12 +2100,12 @@ Just wanna be pure.
             <!-- reCAPTCHA appears here when the MailerLite form requires it (see script.js) -->
             <div class="wl__captcha" id="wl-captcha" hidden></div>
 
-            <button class="btn-ink btn-ink--full" type="submit" id="wl-submit">Join the waitlist</button>
+            <button class="btn-ink btn-ink--full" type="submit" id="wl-submit">Join the list</button>
             <p class="wl__msg" id="wl-msg" role="status" aria-live="polite"></p>
 
             <details class="wl__privacy">
               <summary>How your email is used</summary>
-              <p>Your email (and name, if you give it) is used only to tell you about <em>Before Me, Moon</em>: the physical edition, pre-orders and release updates. It’s never sold or shared. The list is kept by MailerLite (EU). To keep bots out, the form uses Google reCAPTCHA, which loads only when you start filling it in. Every email has an unsubscribe link. To have your details deleted, reply to any email.</p>
+              <p>Your email (and name, if you give it) is used only to tell you about <em>Before Me, Moon</em>: bookstores, readings and new editions. It’s never sold or shared. The list is kept by MailerLite (EU). To keep bots out, the form uses Google reCAPTCHA, which loads only when you start filling it in. Every email has an unsubscribe link. To have your details deleted, reply to any email.</p>
             </details>
           </form>
 
@@ -1761,42 +2117,56 @@ Just wanna be pure.
           </div>
         </div>
       </div>
-      <p class="folio" aria-hidden="true">BEFORE ME, MOON / 09</p>
+      <p class="folio" aria-hidden="true">BEFORE ME, MOON / 13</p>
     </section>
 
-    <!-- ═══════════════════════ 10 — TO THE PERSON HOLDING THIS BOOK ═══════════════════════ -->
-    <section class="reader page-sec" aria-labelledby="reader-title">
-      <div class="wrap-narrow">
-        <h2 class="meta reader__title" id="reader-title">To the person holding this book</h2>
-        <div class="reader__body">
-          <p class="reveal">Someone once told me I shouldn’t put all of my poems online.</p>
-          <p class="reveal reader__quote">“That’s too good to read for free.”</p>
-          <p class="reveal">I laughed, but I kept the sentence.</p>
-          <p class="reveal">So if you bought this book, borrowed it, shared a page with someone, waited for it, supported it, or simply made it this far:</p>
-          <p class="reveal reader__thanks">thank you.</p>
-          <p class="reveal">A book only needs one person to write it.</p>
-          <p class="reveal">But it needs someone else to become real.</p>
-        </div>
-      </div>
-      <p class="folio" aria-hidden="true">BEFORE ME, MOON / 10</p>
-    </section>
-
-    <!-- ═══════════════════════ 11 — FINAL PAGE ═══════════════════════ -->
+    <!-- ═══════════════════════ FINAL PAGE ═══════════════════════ -->
     <section class="final" aria-label="Final page">
       <div class="final__text">
         <p class="reveal">I thought this was the last page.</p>
         <p class="reveal">Then the moon came back.</p>
         <p class="reveal final__last">So did I.</p>
       </div>
-
-      <div class="final__colophon">
-        <p>BEFORE ME, MOON</p>
-        <p>Mike Ramírez</p>
-        <a class="final__back pen-link" href="#top">Back to the beginning ↑</a>
-        <p class="final__copy">© 2026 Mike Ramírez. All poems reserved.</p>
-      </div>
     </section>
   </main>
+
+  <!-- ═══════════════════════ CONTACT & FOOTER ═══════════════════════ -->
+  <footer class="foot" id="contact">
+    <div class="wrap">
+      <div class="foot__grid">
+        <div>
+          <h2 class="foot__title">Write back.</h2>
+          <a class="foot__mail txt-link" href="mailto:mxramirez@pm.me">mxramirez@pm.me</a>
+          <p class="small">Readers, booksellers and journalists all reach the same person.</p>
+        </div>
+        <div class="foot__cols">
+          <nav aria-labelledby="foot-buy">
+            <h3 class="meta" id="foot-buy">The book</h3>
+            <ul>
+              <li><a class="txt-link" href="https://publishnl.bookmundo.com/books/22134439" target="_blank" rel="noopener">Paperback, €18.99</a></li>
+              <li><a class="txt-link" href="https://publishnl.bookmundo.com/site/?r=userwebsite/bookdetails&amp;id=22134424" target="_blank" rel="noopener">Hardcover, €33.01</a></li>
+              <li><a class="txt-link" href="https://payhip.com/buy?link=4xL3e">E-book, €9.99</a></li>
+              <li><a class="txt-link" href="#pages">Read a page</a></li>
+            </ul>
+          </nav>
+          <nav aria-labelledby="foot-more">
+            <h3 class="meta" id="foot-more">Mike Ramírez</h3>
+            <ul>
+              <li><a class="txt-link" href="#author">About the author</a></li>
+              <li><a class="txt-link" href="#press-kit">Press kit</a></li>
+              <li><a class="txt-link" href="#waitlist">Newsletter</a></li>
+              <li><a class="txt-link" href="https://www.tiktok.com/@beforememoon.poems" target="_blank" rel="noopener me">TikTok</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+      <div class="foot__base">
+        <p>© 2026 Mike Ramírez. All poems reserved.</p>
+        <p>ISBN 9789403998503 (paperback), 9789403998459 (hardcover)</p>
+        <a class="final__back pen-link" href="#top">Back to the beginning ↑</a>
+      </div>
+    </div>
+  </footer>
 
   <!-- ALL SCRIPTS (was script.js): waitlist (MailerLite), pages, moon, menu, book preview -->
   <script>
@@ -1840,6 +2210,15 @@ const WAITLIST_CONFIG = {
   buttondownUsername: "", // e.g. "beforememoon"
   endpoint: "", // e.g. "https://xyz.supabase.co/functions/v1/waitlist"
 };
+
+/* ─────────────────────────────────────────────────────────────
+   RETAILERS — Bol.com and other bookstores
+   Add a shop ONLY after opening its real product page and checking
+   title, author and ISBN. Nothing shows on the site while this is empty.
+   Example:
+     { name: "Bol.com", edition: "Paperback", url: "https://www.bol.com/..." },
+   ───────────────────────────────────────────────────────────── */
+const RETAILERS = [];
 
 (() => {
   "use strict";
@@ -2191,12 +2570,12 @@ const WAITLIST_CONFIG = {
         showDone(note);
       } catch (err) {
         say(err.message === "config"
-          ? "The waitlist isn’t connected yet. (Set it up in script.js.)"
+          ? "The list isn’t connected yet."
           : "Something went wrong on the way. Please try again in a moment.", true);
         if (useCaptcha && captchaId !== null) window.grecaptcha.reset(captchaId); // a token works only once
       } finally {
         submit.disabled = false;
-        submit.textContent = "Join the waitlist";
+        submit.textContent = "Join the list";
       }
     });
   }
@@ -2289,7 +2668,7 @@ const WAITLIST_CONFIG = {
       const f = el("div", "fb-face fb-face--center fb-end", `
         ${top}
         <p class="fb-end__line">Some words are only the beginning.</p>
-        <a class="btn-ink" href="https://payhip.com/buy?link=4xL3e">Discover the full collection — €9.99</a>
+        <a class="btn-ink" href="#editions">Choose your edition</a>
         ${more}
         <button type="button" class="fb-end__cover" data-cover>Back to the cover</button>`);
       f.dataset.label = "End of preview";
@@ -2549,6 +2928,26 @@ const WAITLIST_CONFIG = {
     });
   }
 
+  /* ── Checked retailers (see RETAILERS above) ───────────────── */
+  function initRetailers() {
+    const box = $("#retailers");
+    const shops = RETAILERS.filter((r) => r.name && /^https:\/\//.test(r.url || ""));
+    if (!box || !shops.length) return;
+    shops.forEach((r) => {
+      const a = document.createElement("a");
+      a.className = "txt-link";
+      a.href = r.url;
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.textContent = r.edition ? `${r.name} (${r.edition})` : r.name;
+      const li = document.createElement("li");
+      li.appendChild(a);
+      $("ul", box).appendChild(li);
+    });
+    box.hidden = false;
+  }
+
+  initRetailers();
   initNav();
   initScroll();
   initMoon();
